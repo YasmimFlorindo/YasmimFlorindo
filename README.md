@@ -8,7 +8,6 @@
   <h1>Sobre mim</h1>
   <p>Olá! Sou Yasmim Florindo, estudante e entusiasta da tecnologia, com interesse em <b>Engenharia de Software, Desenvolvimento de Software e Banco de Dados</b>.</p>
   <p>Atualmente, estou aprofundando meus conhecimentos em programação, estruturação de dados e desenvolvimento de soluções tecnológicas. Gosto de aprender na prática, explorar novas tecnologias e transformar conhecimentos em projetos reais.</p>
-  <br>
   <h1>Meus principais interesses:</h1>
   <ul>
     <li>Desenvolvimento de Software</li>
@@ -17,7 +16,6 @@
     <li>Estruturação e modelagem de dados</li>
     <li>Resolução de problemas através da tecnologia</li>
   </ul>
-  <br>
   <h1>Tecnologias e ferramentas:</h1>
   <ul>
     <li>Python</li>
