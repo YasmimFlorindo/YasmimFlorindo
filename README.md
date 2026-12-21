@@ -1,8 +1,11 @@
 <div align="center">
 <img src="banner.jpeg" width="100%" />
 </div>
+<br>
 
 <hr>
+
+<br>
 
 <div text-align="center">
   <h1>Sobre mim</h1>
