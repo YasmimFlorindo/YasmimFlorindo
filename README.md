@@ -6,7 +6,7 @@
 <hr>
 
 <div align="center">
-  <img src="pc.jpeg" width="200" align="left" />
+  <img src="pc.jpeg" width="30%" align="left" />
 
   <h1>Olá! Eu sou a Yasmim 👋</h1>
 
