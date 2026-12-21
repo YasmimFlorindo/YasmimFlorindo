@@ -5,8 +5,6 @@
 
 <hr>
 
-<br>
-
 <div text-align="center">
   <h1>Sobre mim</h1>
   <p>Olá! Sou Yasmim Florindo, estudante e entusiasta da tecnologia, com interesse em <b>Engenharia de Software, Desenvolvimento de Software e Banco de Dados</b>.</p>
