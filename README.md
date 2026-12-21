@@ -1,6 +1,7 @@
 <div align="center">
 <img src="banner.jpeg" width="100%" />
 </div>
+
 👩‍💻 **Sobre mim:**
 
 Olá! Sou Yasmim Florindo, estudante e entusiasta da tecnologia, com interesse em **Engenharia de Software, Desenvolvimento de Software e Banco de Dados**.
