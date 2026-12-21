@@ -8,7 +8,7 @@
 <div align="center">
   <img src="pc.jpeg" width="200" align="left" />
 
-  <h1>Olá! Eu sou a Yasmim 👋</h2>
+  <h1>Olá! Eu sou a Yasmim 👋</h1>
 
   <p>
     Sou estudante de Sistemas de Informação e Técnica em Informática.
